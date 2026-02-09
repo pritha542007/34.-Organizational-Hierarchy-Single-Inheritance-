@@ -1,0 +1,6 @@
+class Company { void role(){ System.out.println("Employee"); } }
+class Manager extends Company {
+    public static void main(String[] a){
+        new Manager().role();
+    }
+}
